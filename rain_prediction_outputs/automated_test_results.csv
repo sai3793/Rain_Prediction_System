@@ -1,0 +1,5 @@
+test_name,expected_result,actual_result,status
+High humidity and low pressure,Rain probability at least 50%,77.4%,PASS
+Low humidity and high pressure,Rain probability below 30%,2.96%,PASS
+Freezing temperature and high humidity,Wintry precipitation warning,Possible snow or wintry precipitation: temperature is below 0°C and humidity is high.,PASS
+Invalid humidity input,ValueError,Humidity must be between 0 and 100 percent.,PASS

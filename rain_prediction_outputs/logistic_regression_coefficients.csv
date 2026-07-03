@@ -1,0 +1,4 @@
+feature,coefficient,effect_on_rain_probability,absolute_strength
+humidity_pct,1.282243956666057,Increases rain probability,1.282243956666057
+pressure_hpa,-0.9767031359939694,Reduces rain probability,0.9767031359939694
+temperature_c,-0.1633996755354383,Reduces rain probability,0.1633996755354383

@@ -1,0 +1,4 @@
+scenario,humidity_pct,pressure_hpa,temperature_c,historical_probability_pct,historical_prediction,ml_probability_pct,ml_prediction,recommendation,precipitation_alert
+High humidity and low pressure,82,1008,18,94.14,Rain very likely,77.4,Rain very likely,Bring an umbrella and wear waterproof clothing.,No wintry precipitation alert.
+Low humidity and high pressure,55,1023,20,3.14,Rain unlikely,2.96,Rain unlikely,"Dry conditions are more likely, but weather can still change.",No wintry precipitation alert.
+Freezing temperature and high humidity,88,1007,-2,94.14,Rain very likely,91.8,Rain very likely,Bring an umbrella and wear waterproof clothing.,Possible snow or wintry precipitation: temperature is below 0°C and humidity is high.

@@ -1,0 +1,7 @@
+metric,value
+Accuracy,81.64
+Sensitivity / Rain Recall,75.16
+Specificity / No-Rain Recall,86.54
+Rain Precision,80.82
+F1-score for Rain,0.779
+ROC-AUC Score,0.901
